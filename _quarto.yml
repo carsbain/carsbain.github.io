@@ -8,11 +8,13 @@ website:
       - href: index.qmd
         text: Home
       - about.qmd
+      - Projects.qmd 
+      - Resume.qmd
 
 format:
   html:
     theme:
-      - cosmo
+      - Morph
       - brand
     css: styles.css
     toc: true

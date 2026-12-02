@@ -1,0 +1,14 @@
+---
+title: "Watershed Capstone Project "
+description: "Implications of the Central Arizona Project"
+author:
+  - name: Carson Bainbridge
+date: 05-04-2026
+categories: [Quarto, R, MEDS]
+image: MtRainer.heic
+draft: false
+---
+
+Here is where I will start writing my actual blog post content...
+
+## [View my PowerPoint presentation](CB_Capstone.pptx)

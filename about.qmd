@@ -2,8 +2,6 @@
 title: "About"
 ---
 
-About this site
+About Carson
 
-```{r}
-1 + 1
-```
+Motivated graduate student pursuing a Professional Science Master’s in Ecosystem Science and Sustainability, with a concentration in Water Resources Management. Passionate about water rights issues, streamflow patterns, and municipal water quality management. Seeking opportunities to apply data analysis, sustainable practices, and ecological knowledge to make a meaningful impact on water sustainability in the Colorado River Basin / Western U.S.

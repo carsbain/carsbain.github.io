@@ -1,11 +1,23 @@
 ---
-title: "carsbain.github.io"
+title: "Carson Bainbridge"
+image: GradImage.jpeg
+about: 
+  template: trestles
+  image-shape: rounded
+  image-width: 15em
+  links:
+    - text: LinkedIn
+      href: www.linkedin.com/in/carsonbainbridge
+    - text: GitHub
+      href: https://github.com/carsbain
+    - text: Email
+      href: mailto:carsbain@colostate.edu 
 ---
 
-This is a Quarto website.
+**Colorado State University**
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Professional Science Masters, Ecosystem Science and Sustainability Department
 
-```{r}
+Water Resource Management
 
-```
+Estimated Graduation: May 2027

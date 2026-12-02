@@ -1,0 +1,126 @@
+---
+title: "Resume"
+image: resume.jpeg
+---
+
+## **CARSON BAINBRIDGE** 
+
+Fort Collins, CO 80521 \| (425) 753 - 3241
+
+### DATA ANALYSIS PROFILE 
+
+Sustainability \| Environmental Education \| Hydrology 
+
+Motivated graduate student pursuing a Professional Science Master’s in Ecosystem Science and Sustainability, with a concentration in Water Resources Management. Passionate about water rights issues, streamflow patterns, and municipal water quality management. Seeking opportunities to apply data analysis, sustainable practices, and ecological knowledge to make a meaningful impact on water sustainability in the Western U.S.
+
+### ENVIRONMENTAL EDUCATION EXPERIENCE 
+
+Stormwater Intern, City of Fort Collins \| *Fort Collins, CO* \| July 2026 – September 2026
+
+- Developed a scope of work for municipal stormwater (MS4) permit education requirements
+
+- Engaged in collaborative work with Environmental Regulatory Affairs department  
+
+- Worked to improve the MS4 permit’s education and outreach program
+
+Education Intern, Wild Bear Nature Center \| *Nederland, CO* \| May – June 2025
+
+- Assisted lead educator in management of children aged 5-12  
+
+- Developed environmental education lessons weekly  
+
+- Taught outdoor skills  
+
+Chemistry Tutor, CSU TILT Center \| *Fort Collins, CO* \| August – December 2025
+
+- Assisted students during scheduled class sessions
+
+- Facilitated group learning sessions weekly, developing new content and exercises
+
+Outdoor Guide, CSU Outdoor Programs \| *Fort Collins, CO* \| August 2024 – Current
+
+- Facilitated safe practices outdoors while teaching usable skills
+
+- Created and delivered presentations semesterly on applicable outdoor skills
+
+- Develop and improve guiding skills  
+
+### COMMUNICATION EXPERIENCE  
+
+Fundraising officer and team captain, CSU Sport Clubs \| *Fort Collins, CO* \| August 2024 – Current  
+
+- Advance fundraising opportunities, raising team thousands of dollars in team income  
+
+- Cooperate with other team officers to all team- related processes
+
+- Manage practices, events, and make important team decisions as an officer team  
+
+### PROFESSIONAL EXPERIENCE  
+
+- South Platte River Forum student attendee \| 2025
+
+- Job shadowing with the City of Fort Collins Water Utilities \| 2025
+
+### DATA ANALYSIS AND HYDROLOGY SKILLS  
+
+- Proficient in coding using RStudio and Excel for data analysis and visualization
+
+- familiarity with GitHub to complete pull requests, manage code, and publish workflows
+
+- Proficient in ArcGIS
+
+- Skillful in Microsoft Office Suite
+
+- Project design and data analysis regarding water measurement techniques
+
+- Experience with physical watershed measurement tools
+
+- Utilizing coding skills to perform hydrologic calculations and evaluate hydrologic responses  
+
+- Governance and legal framework evaluation  
+
+- Extensive knowledge of the Colorado River Basin and related sustainability challenges
+
+- Experience regarding snow hydrology, evaporation, and hydrologic modeling in Rstudio  
+
+### EDUCATION  
+
+**Colorado State University** \| Fort Collins, Colorado 80521  
+
+Professional Science Masters, Ecosystem Science and Sustainability \| Expected 2027
+
+- Concentration: Water Resource Management
+
+Bachelor of Science in Ecosystem Science and Sustainability \| GPA 3.9 \| 2026  
+
+- Dean’s list (6 semesters), Cum Laude Honors  
+
+- Relevant Coursework: Calculus, chemistry, physics, biology, strategic writing and communication, biostatistics, communication in natural resources, water sustainability in the Western U.S., ecosystem ecology, global environmental sustainability
+
+### RESEARCH EXPERIENCE  
+
+Undergraduate Researcher, Colorado State University \| August 2024- December 2025  
+
+- Mentored under Dr. Steven Fassnacht, researching spatial and temporal patterns in snowpack density to inform sampling for mountain sites in Colorado.  
+
+- Data Analysis using Excel and R, and technical communication experience
+
+- Participation in CSU’s Warner Natural Resource Days (2025), CSU’s Celebrate
+
+o Undergraduate Research and Creativity Showcase (2025), and CSU Engineering’s Hydrology Days (2025)
+
+Watershed Capstone Project, Colorado State University \| January – May 2026  
+
+- Lead on research project regarding implications of the Central Arizona Project canal system  
+
+- Utilized project development skills to formulate a project in a small-time frame
+
+- Utilized data analysis and visual presentation  
+
+### CERTIFICATIONS & HONORS 
+
+- Warner College of Natural Resource dean’s list \| 2023-2026  
+
+- Project WET certified \| 2025  
+
+- Wilderness First Responder and CPR certified \| 2025
