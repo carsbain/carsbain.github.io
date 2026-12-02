@@ -2,7 +2,8 @@ project:
   type: website
   output-dir: docs
 website:
-  title: "carsbain.github.io"
+  title: "Carson Bainbridge"
+
   navbar:
     left:
       - href: index.qmd

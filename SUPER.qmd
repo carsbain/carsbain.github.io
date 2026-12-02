@@ -1,0 +1,17 @@
+---
+title: "Undergraduate Snow Hydrology Research"
+description: "Delieverables from the Skills for Undergraduate Participation in Ecological Reserach Program (SUPER) under Steven Fassnacht"
+author:
+  - name: Carson Bainbridge
+draft: false
+---
+
+![](Projects/cam_pass.jpeg)
+
+Presentation for CSU Engineering Department's Hydrology Days can be found here: [Hydrology_Days_Presentation.pptx](Hydrology_Days_Presentation.pptx)
+
+Research Paper for SUPER can be found here: [SUPER.docx](SUPER.docx)
+
+CSU's Celebration for Undergraduate Research (CURC) poster:
+
+![](Projects/SUPER Poster Carson Bainbridge.jpeg)

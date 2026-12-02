@@ -1,0 +1,11 @@
+---
+title: "Drought Contingency Plan "
+description: "Final Project Presentation for Water Sustainability in the Western United States course at CSU"
+author:
+  - name: Carson Bainbridge
+draft: false
+---
+
+![](Water-Sustainability-West/CODCP.jpeg)
+
+Slides can be found here: [Colorado_River.pptx](Colorado_River.pptx)

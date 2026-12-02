@@ -1,9 +1,8 @@
 ---
-title: "Resume"
-image: resume.jpeg
+title: "My Resume"
 ---
 
-## **CARSON BAINBRIDGE** 
+## ![](resume.jpeg)**CARSON BAINBRIDGE** 
 
 Fort Collins, CO 80521 \| (425) 753 - 3241
 

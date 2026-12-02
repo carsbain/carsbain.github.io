@@ -1,0 +1,25 @@
+---
+title: "Watershed Capstone Project "
+description: "Implications of the Central Arizona Project"
+author:
+  - name: Carson Bainbridge
+draft: false
+---
+
+![](CAP.jpeg)
+
+## **Impacts of the Central Arizona Project Canal** 
+
+Carson Bainbridge
+
+Colorado State University
+
+WR 440: Watershed Problem Analysis
+
+Dr. Stephanie Kampf, Kira Puntenney-Desmond
+
+May 13, 2026
+
+Slides can be found here: [View my PowerPoint presentation](CB_Capstone.pptx)
+
+Paper can be found here: [Capstonefinal.docx](Capstonefinal.docx)
