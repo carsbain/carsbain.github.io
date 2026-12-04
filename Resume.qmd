@@ -2,17 +2,17 @@
 title: "My Resume"
 ---
 
-## ![](resume.jpeg)**CARSON BAINBRIDGE** 
+## ![](resume.jpeg)**CARSON BAINBRIDGE**
 
 Fort Collins, CO 80521 \| (425) 753 - 3241
 
-### DATA ANALYSIS PROFILE 
+### DATA ANALYSIS PROFILE
 
 Sustainability \| Environmental Education \| Hydrology 
 
 Motivated graduate student pursuing a Professional Science Master’s in Ecosystem Science and Sustainability, with a concentration in Water Resources Management. Passionate about water rights issues, streamflow patterns, and municipal water quality management. Seeking opportunities to apply data analysis, sustainable practices, and ecological knowledge to make a meaningful impact on water sustainability in the Western U.S.
 
-### ENVIRONMENTAL EDUCATION EXPERIENCE 
+### ENVIRONMENTAL EDUCATION EXPERIENCE
 
 Stormwater Intern, City of Fort Collins \| *Fort Collins, CO* \| July 2026 – September 2026
 
@@ -44,7 +44,7 @@ Outdoor Guide, CSU Outdoor Programs \| *Fort Collins, CO* \| August 2024 – Cur
 
 - Develop and improve guiding skills  
 
-### COMMUNICATION EXPERIENCE  
+### COMMUNICATION EXPERIENCE 
 
 Fundraising officer and team captain, CSU Sport Clubs \| *Fort Collins, CO* \| August 2024 – Current  
 
@@ -54,13 +54,13 @@ Fundraising officer and team captain, CSU Sport Clubs \| *Fort Collins, CO* \| A
 
 - Manage practices, events, and make important team decisions as an officer team  
 
-### PROFESSIONAL EXPERIENCE  
+### PROFESSIONAL EXPERIENCE 
 
 - South Platte River Forum student attendee \| 2025
 
 - Job shadowing with the City of Fort Collins Water Utilities \| 2025
 
-### DATA ANALYSIS AND HYDROLOGY SKILLS  
+### DATA ANALYSIS AND HYDROLOGY SKILLS 
 
 - Proficient in coding using RStudio and Excel for data analysis and visualization
 
@@ -82,7 +82,7 @@ Fundraising officer and team captain, CSU Sport Clubs \| *Fort Collins, CO* \| A
 
 - Experience regarding snow hydrology, evaporation, and hydrologic modeling in Rstudio  
 
-### EDUCATION  
+### EDUCATION 
 
 **Colorado State University** \| Fort Collins, Colorado 80521  
 
@@ -96,7 +96,7 @@ Bachelor of Science in Ecosystem Science and Sustainability \| GPA 3.9 \| 2026 �
 
 - Relevant Coursework: Calculus, chemistry, physics, biology, strategic writing and communication, biostatistics, communication in natural resources, water sustainability in the Western U.S., ecosystem ecology, global environmental sustainability
 
-### RESEARCH EXPERIENCE  
+### RESEARCH EXPERIENCE 
 
 Undergraduate Researcher, Colorado State University \| August 2024- December 2025  
 
@@ -116,7 +116,7 @@ Watershed Capstone Project, Colorado State University \| January – May 2026  
 
 - Utilized data analysis and visual presentation  
 
-### CERTIFICATIONS & HONORS 
+### CERTIFICATIONS & HONORS
 
 - Warner College of Natural Resource dean’s list \| 2023-2026  
 

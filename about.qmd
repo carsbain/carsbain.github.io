@@ -1,5 +1,14 @@
 ---
 title: "About"
+image: GradImage.jpeg
+about: 
+  template: trestles
+  image-shape: rounded
+  image-width: 20em
 ---
 
-I am a motivated graduate student pursuing a Professional Science Master’s in Ecosystem Science and Sustainability, with a concentration in Water Resources Management. I am passionate about water rights issues, streamflow patterns, and municipal water quality management. I am currently seeking opportunities to apply data analysis, sustainable practices, and ecological knowledge to make a meaningful impact on water sustainability in the Colorado River Basin / Western U.S.
+I completed my undergraduate degree in Ecosystem Science and Sustainability at Colorado State University in May 2026.
+
+Currently, I am a motivated graduate student pursuing a Professional Science Master’s in Ecosystem Science and Sustainability, with a concentration in Water Resources Management. I am passionate about water rights issues, streamflow patterns, and municipal water quality management. I am currently seeking opportunities to apply data analysis, sustainable practices, and ecological knowledge to make a meaningful impact on water sustainability in the Colorado River Basin / Western U.S.
+
+I love outdoor recreation and play D1 Club lacrosse at CSU!

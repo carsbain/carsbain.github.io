@@ -14,4 +14,4 @@ Research Paper for SUPER can be found here: [SUPER.docx](SUPER.docx)
 
 CSU's Celebration for Undergraduate Research (CURC) poster:
 
-![](Projects/SUPER Poster Carson Bainbridge.jpeg)
+![](Projects/SUPER%20Poster%20Carson%20Bainbridge.jpeg)

@@ -1,13 +1,15 @@
 ---
 title: "Carson Bainbridge"
-image: GradImage.jpeg
+website:
+  title: "Carson Bainbridge"
+image: Graduation.jpeg
 about: 
   template: trestles
   image-shape: rounded
-  image-width: 15em
+  image-width: 20em
   links:
     - text: LinkedIn
-      href: www.linkedin.com/in/carsonbainbridge
+      href: https://www.linkedin.com/in/carsonbainbridge/
     - text: GitHub
       href: https://github.com/carsbain
     - text: Email
@@ -20,4 +22,4 @@ Professional Science Masters, Ecosystem Science and Sustainability Department
 
 Water Resource Management & Hydrological Data Analysis
 
-Estimated Graduation: May 2027
+Estimated Graduation: **May 2027**
